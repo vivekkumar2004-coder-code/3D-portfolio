@@ -1,5 +1,5 @@
 import React from "react";
-import Marquee from "../component/marquee";
+import Marquee from "../component/Marquee";
 import { socials } from "../constants/index";
 import { useRef } from "react";
 import { useGSAP } from "@gsap/react";

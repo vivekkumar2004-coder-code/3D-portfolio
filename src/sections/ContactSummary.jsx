@@ -1,5 +1,5 @@
 import React, { useRef } from "react";
-import Marquee from "../component/marquee";
+import Marquee from "../component/Marquee";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 
